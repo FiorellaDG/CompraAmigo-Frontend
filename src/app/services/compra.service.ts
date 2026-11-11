@@ -106,3 +106,4 @@ export function mensajeDeError(error: HttpErrorResponse): string {
   }
   return error.error?.message ?? 'La solicitud no se pudo completar.';
 }
+// Revision de metodos de procesamiento de compra
