@@ -8,4 +8,3 @@ export const appConfig: ApplicationConfig = {
   providers: [provideRouter(routes), provideHttpClient(withInterceptors([loginInterceptor]))],
 };
 
-// Revision de proveedores principales de la app
