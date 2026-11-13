@@ -3,3 +3,4 @@ export class RegistroDto {
   username: string = '';
   password: string = '';
 }
+// Revision de campos requeridos para registro
