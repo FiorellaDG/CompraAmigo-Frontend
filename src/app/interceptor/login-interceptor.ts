@@ -21,3 +21,4 @@ export const loginInterceptor: HttpInterceptorFn = (req, next) => {
     return throwError(() => error);
   }));
 };
+// Verificacion de cabeceras de autorizacion HTTP
