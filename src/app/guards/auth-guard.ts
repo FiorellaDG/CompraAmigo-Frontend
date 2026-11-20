@@ -27,4 +27,3 @@ export class AuthGuard implements CanActivate {
     return true;
   }
 }
-// Verificacion de acceso en guard de autenticacion
