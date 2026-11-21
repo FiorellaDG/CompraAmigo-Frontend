@@ -12,3 +12,4 @@ export const requiereCliente: CanActivateFn = () =>
 export const requiereAdmin: CanActivateFn = () =>
   inject(SesionService).sesion()?.roles.includes('ROLE_ADMIN') === true ||
     inject(Router).createUrlTree(['/catalogo']);
+// Revision de validacion de credenciales de usuario
