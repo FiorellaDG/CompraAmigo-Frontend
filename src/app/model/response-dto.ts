@@ -5,3 +5,4 @@ export class ResponseDto {
   username: string = '';
   roles: string[] = [];
 }
+// Revision de formato de respuesta de la API
