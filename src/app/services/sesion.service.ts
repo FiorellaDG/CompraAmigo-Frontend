@@ -19,4 +19,3 @@ export class SesionService {
 
   cerrar(): void { this.login.logout(); }
 }
-// Revision de manejo de estado de sesion
