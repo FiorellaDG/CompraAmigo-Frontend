@@ -52,4 +52,3 @@ export function sugerirAlternativas(productos: Producto[], busqueda: string, cat
     .slice(0, cantidad)
     .map(resultado => resultado.producto);
 }
-// Revision de campos para filtros del catalogo
