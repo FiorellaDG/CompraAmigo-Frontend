@@ -14,3 +14,4 @@ import { inject } from '@angular/core';
 export class App {
   readonly sesion = inject(SesionService);
 }
+// Verificacion de carga inicial de componentes
