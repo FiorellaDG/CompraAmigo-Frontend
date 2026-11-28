@@ -101,4 +101,3 @@ mat-form-field { width: 100%; }
 .mat-mdc-input-element { box-sizing: border-box; }
 .campos > mat-form-field.ancho { grid-column: 1 / -1; }
 .soporte, .chat-panel form { display: flex; flex-direction: column; gap: 8px; }
-/* Revision de estilos globales y margenes */
