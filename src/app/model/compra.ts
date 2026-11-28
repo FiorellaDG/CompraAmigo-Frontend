@@ -77,4 +77,3 @@ export interface Pedido {
 
 export const ESTADOS_PEDIDO = ['En preparación', 'En camino', 'Entregado'] as const;
 
-// Revision de propiedades del modelo Compra
