@@ -18,3 +18,4 @@ export const routes: Routes = [
   {path: 'soporte', canActivate: [requiereSesion, requiereCliente], loadComponent: () => import('./componente/soporte-component/soporte-component').then(m => m.Soporte)},
   {path: '**', redirectTo: 'catalogo'},
 ];
+// Revision de navegacion y rutas activas
