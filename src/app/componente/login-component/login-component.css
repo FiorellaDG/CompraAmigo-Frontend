@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 .login-wrapper {
   display: flex;
   justify-content: center;
@@ -5,130 +7,137 @@
   min-height: calc(100vh - 64px);
   padding: 24px;
   box-sizing: border-box;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
 .login-split-card {
   display: flex;
   flex-direction: row;
   width: 100%;
-  max-width: 900px;
-  border-radius: 18px;
+  max-width: 920px;
+  border-radius: 20px;
   overflow: hidden;
   padding: 0 !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 14px 36px rgba(15, 41, 46, 0.12);
   background: #ffffff;
 }
 
 .left-banner {
   flex: 1;
-  min-height: 480px;
-  background: linear-gradient(155deg, #0f292e 0%, #1b4d3e 55%, #2e7d32 100%);
+  min-height: 500px;
+  background: linear-gradient(155deg, #0d262b 0%, #17493b 55%, #266b32 100%);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
   text-align: center;
-  padding: 32px 28px;
+  padding: 44px 32px;
   color: #ffffff;
 }
 
-.logo-box {
-  height: 300px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 8px;
-}
-
 .brand-logo {
-  width: 260px;
+  width: 240px;
+  max-width: 85%;
   height: auto;
   display: block;
-  transform: scale(1.90);
-  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.45));
+  margin-top: 12px;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.4));
   transition: transform 0.3s ease;
 }
 
 .brand-logo:hover {
-  transform: scale(1.32);
+  transform: scale(1.06);
 }
 
-.banner-overlay h2 {
-  font-size: 26px;
-  font-weight: 700;
-  margin: 0 0 10px 0;
+.banner-text {
+  margin-top: 24px;
 }
 
-.banner-overlay p {
-  font-size: 14px;
+.banner-text h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.35rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
   margin: 0 0 16px 0;
-  opacity: 0.92;
-  line-height: 1.5;
+  color: #ffffff;
 }
 
-.eco-chips {
-  display: flex;
-  justify-content: center;
+.banner-text .highlight {
+  color: #6ee7b7;
+  display: block;
+}
+
+.banner-text p {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.55;
+  margin: 0 auto;
+  max-width: 300px;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .right-form {
   flex: 1.15;
-  padding: 28px 32px;
+  padding: 36px 40px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
-.brand-title {
-  margin-bottom: 12px;
-}
-
-.brand-title h2 {
-  margin: 0;
-  font-size: 24px;
-  font-weight: 700;
-  color: #1f2937;
-}
-
-.brand-title span {
-  font-size: 13px;
-  color: #6b7280;
+.right-form h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin: 0 0 8px 0;
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0f292e;
 }
 
 .form-container {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding-top: 18px;
-  overflow: hidden;
+  gap: 12px;
+  padding-top: 20px;
 }
 
-.role-selector {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 6px;
-}
-
-.role-label {
-  font-size: 13px;
-  font-weight: 500;
-  color: #4b5563;
-}
-
-.full-width {
-  width: 100%;
-}
-
-.btn-primary-eco {
-  height: 44px;
-  font-size: 15px;
-  font-weight: 600;
-  background-color: #2e7d32 !important;
+.form-container button[type="submit"] {
+  height: 46px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  background-color: #1b5e20 !important;
   color: #ffffff !important;
-  border-radius: 22px !important;
-  margin-top: 4px;
+  border-radius: 24px !important;
+  margin-top: 8px;
+  letter-spacing: 0.01em;
+  box-shadow: 0 6px 16px rgba(27, 94, 32, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.form-container button[type="submit"]:hover:not(:disabled) {
+  background-color: #2e7d32 !important;
+  transform: translateY(-1px);
+}
+
+.error {
+  color: #b91c1c;
+  background: #fef2f2;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  margin: 8px 0;
+}
+
+.aviso {
+  color: #065f46;
+  background: #ecfdf5;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  margin: 8px 0;
 }
 
 @media (max-width: 768px) {
@@ -136,6 +145,13 @@
     flex-direction: column;
   }
   .left-banner {
-    min-height: 220px;
+    min-height: 280px;
+    padding: 32px 24px;
+  }
+  .brand-logo {
+    width: 190px;
+  }
+  .banner-text h1 {
+    font-size: 1.9rem;
   }
 }
