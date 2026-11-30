@@ -208,7 +208,25 @@ La arquitectura define la comunicación entre Angular y Spring Boot mediante una
 
 Por ello, antes de considerar completa la integración, es necesario verificar la correspondencia de los endpoints, los DTOs y las respuestas entre ambas aplicaciones.
 
-## 11. Conclusión
+
+## 11. Flujo de procesamiento de pedidos
+
+El módulo de pedidos permite registrar las compras realizadas por los usuarios y administrar su seguimiento.
+
+El proceso implementado en el backend comprende las siguientes etapas:
+
+1. El usuario envía una solicitud para crear un pedido.
+2. El controlador recibe la información y verifica el rol autorizado.
+3. El servicio comprueba que existan productos en el pedido.
+4. Se verifica la existencia del usuario y de los productos.
+5. Se comprueba que haya stock suficiente.
+6. Se actualizan las existencias de los productos.
+7. Se calculan el subtotal, el costo de envío y el total.
+8. Se registra el pedido y sus respectivos detalles.
+9. Se devuelve el resultado de la operación.
+
+
+## 12. Conclusión
 
 La arquitectura de CompraAmigo permite separar la presentación, la lógica de negocio y la persistencia de información.
 
